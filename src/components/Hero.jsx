@@ -22,7 +22,7 @@ function RotatingBadge() {
           </textPath>
         </text>
       </svg>
-      <img src="/images/c/manta-clasica.jpg" alt="" className="badge__img" />
+      <img src="/images/c/manta-clasica.webp" alt="" className="badge__img" />
     </div>
   )
 }
@@ -100,7 +100,8 @@ export default function Hero() {
             transition={{ duration: 1.4, delay: 0.3, ease: [0.65, 0, 0.35, 1] }}
           >
             <motion.img
-              src="/images/c/poncho-1.jpg"
+              src="/images/c/poncho-1.webp"
+              fetchPriority="high"
               alt="Poncho tejido en telar con franjas oliva y naranja"
               style={{ scale: scaleImg }}
             />
@@ -113,7 +114,7 @@ export default function Hero() {
             animate={{ clipPath: 'inset(0% 0% 0% 0%)' }}
             transition={{ duration: 1.3, delay: 0.7, ease: [0.65, 0, 0.35, 1] }}
           >
-            <img src="/images/c/pashmina-barracan.jpg" alt="Pashmina tipo barracán" />
+            <img src="/images/c/pashmina-barracan.webp" alt="Pashmina tipo barracán" />
           </motion.figure>
 
           <motion.div

@@ -15,7 +15,7 @@ export default function Contact() {
   return (
     <section className="contact" id="contacto" ref={ref}>
       <motion.div className="contact__bg" style={{ scale: bgScale }}>
-        <img src="/images/c/contacto-fondo.jpg" alt="" loading="lazy" />
+        <img src="/images/c/contacto-fondo.webp" alt="" loading="lazy" />
       </motion.div>
       <div className="container contact__inner">
         <Reveal>

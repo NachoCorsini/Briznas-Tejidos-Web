@@ -22,10 +22,10 @@ export default function Workshop() {
         <div className="workshop__grid">
           <div className="workshop__visual">
             <motion.figure className="workshop__img workshop__img--a" style={{ y: y1 }}>
-              <img src="/images/c/taller-carreteles.jpg" alt="Carreteles de hilo en el telar" loading="lazy" />
+              <img src="/images/c/taller-carreteles.webp" alt="Carreteles de hilo en el telar" loading="lazy" />
             </motion.figure>
             <motion.figure className="workshop__img workshop__img--b" style={{ y: y2 }}>
-              <img src="/images/c/taller-telar.jpg" alt="Tela de trama abierta en proceso" loading="lazy" />
+              <img src="/images/c/taller-telar.webp" alt="Tela de trama abierta en proceso" loading="lazy" />
             </motion.figure>
             <motion.p
               className="workshop__stamp"

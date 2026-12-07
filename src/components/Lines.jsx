@@ -1,5 +1,6 @@
-import { useState } from 'react'
-import { AnimatePresence, motion } from 'framer-motion'
+import { useEffect, useRef, useState } from 'react'
+import { AnimatePresence, motion, useInView } from 'framer-motion'
+import { preloadImage } from '../lib/preload'
 import { Reveal, SplitTitle } from './Reveal'
 import { WhatsAppIcon } from './Icons'
 import { LINES } from '../data/lines'
@@ -11,8 +12,16 @@ export default function Lines() {
   const [active, setActive] = useState(LINES[0].id)
   const line = LINES.find((l) => l.id === active)
 
+  // Cuando la sección se acerca a la pantalla, bajamos las fotos de todas las líneas
+  // para que al cambiar de pestaña aparezcan al instante.
+  const sectionRef = useRef(null)
+  const near = useInView(sectionRef, { once: true, margin: '600px 0px' })
+  useEffect(() => {
+    if (near) LINES.forEach((l) => preloadImage(l.image))
+  }, [near])
+
   return (
-    <section className="section lines" id="lineas">
+    <section className="section lines" id="lineas" ref={sectionRef}>
       <div className="container">
         <div className="section-head">
           <div>

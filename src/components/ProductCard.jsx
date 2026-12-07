@@ -2,6 +2,7 @@ import { motion, useMotionValue, useSpring, useTransform } from 'framer-motion'
 import { WhatsAppIcon } from './Icons'
 import { MESSAGES, waLink } from '../config'
 import { CATEGORIES } from '../data/products'
+import { preloadImage } from '../lib/preload'
 
 const categoryLabel = (id) => CATEGORIES.find((c) => c.id === id)?.label
 
@@ -39,6 +40,10 @@ export default function ProductCard({ product, index, onOpen }) {
         style={{ rotateX, rotateY, '--gx': glareX, '--gy': glareY }}
         onMouseMove={handleMove}
         onMouseLeave={reset}
+        // Al acercarse a la tarjeta ya se baja la foto grande del detalle.
+        onPointerEnter={() => preloadImage(product.image)}
+        onTouchStart={() => preloadImage(product.image)}
+        onFocus={() => preloadImage(product.image)}
         onClick={() => onOpen(product)}
         role="button"
         tabIndex={0}

@@ -5,7 +5,7 @@ export const LINES = [
   {
     id: 'vestir',
     title: 'Para vestir',
-    image: '/images/c/line-vestir.jpg',
+    image: '/images/c/line-vestir.webp',
     focus: '50% 50%',
     items: [
       {
@@ -31,7 +31,7 @@ export const LINES = [
   {
     id: 'dormitorio',
     title: 'Para el dormitorio',
-    image: '/images/c/line-dormitorio.jpg',
+    image: '/images/c/line-dormitorio.webp',
     focus: '50% 50%',
     items: [
       {
@@ -51,7 +51,7 @@ export const LINES = [
   {
     id: 'casa',
     title: 'Para la casa',
-    image: '/images/c/line-casa.jpg',
+    image: '/images/c/line-casa.webp',
     focus: '50% 50%',
     items: [
       {
@@ -71,7 +71,7 @@ export const LINES = [
   {
     id: 'cocina',
     title: 'Para la cocina',
-    image: '/images/c/line-cocina.jpg',
+    image: '/images/c/line-cocina.webp',
     focus: '50% 50%',
     items: [
       {

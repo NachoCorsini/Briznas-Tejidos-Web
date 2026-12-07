@@ -13,8 +13,8 @@ export const ABOUT = {
   role: 'Tejedor · fundador de Briznas',
 
   // Capturas del video "Manos que hablan. Marcelo Corsini - Tejedor. Capítulo 5"
-  photo: '/images/c/marcelo.jpg',
-  secondaryPhoto: '/images/c/marcelo-telar.jpg',
+  photo: '/images/c/marcelo.webp',
+  secondaryPhoto: '/images/c/marcelo-telar.webp',
   secondaryCaption: 'en el telar',
 
   youtube: 'mMq3xHcRBxw',
