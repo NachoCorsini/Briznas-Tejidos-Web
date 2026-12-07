@@ -3,6 +3,7 @@
 //  1. Copiá la foto completa a /public/images y el recorte 4:5 a /public/images/c
 //  2. Corré `npm run images` para generar los .webp (después podés mover los .jpg a _originales/)
 //  3. Agregá un objeto a PRODUCTS usando las rutas .webp
+//  Si reemplazás una foto, guardala con otro nombre: el navegador la guarda 30 días.
 //  - image: foto completa (se ve en el detalle) · card: recorte 4:5 para la tarjeta
 // ─────────────────────────────────────────────────────────────
 

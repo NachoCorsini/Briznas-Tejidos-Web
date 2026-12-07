@@ -9,7 +9,8 @@ export default function Footer() {
           <Logo light />
           <p className="footer__tag">{SITE.tagline}</p>
         </div>
-        <p className="footer__copy">
+        {/* El año sale del HTML pre-generado: se actualiza con el primer deploy de cada año. */}
+        <p className="footer__copy" suppressHydrationWarning>
           © {new Date().getFullYear()} Briznas · {SITE.location}
         </p>
       </div>

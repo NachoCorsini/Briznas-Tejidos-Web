@@ -78,7 +78,7 @@ function Portrait({ onPlay }) {
       className={`about__portrait ${ABOUT.youtube ? 'about__portrait--video' : ''}`}
       onClick={ABOUT.youtube ? onPlay : undefined}
     >
-      <img src={main} alt={`${ABOUT.name}, tejedor de Briznas`} />
+      <img src={main} alt={`${ABOUT.name}, tejedor de Briznas`} loading="lazy" />
       {ABOUT.youtube && (
         <button
           className="about__play"

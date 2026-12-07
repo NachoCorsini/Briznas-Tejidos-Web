@@ -5,6 +5,7 @@ import GrassField from './GrassField'
 import { ArrowIcon, WhatsAppIcon } from './Icons'
 import { MESSAGES, SITE, waLink } from '../config'
 import { scrollToId } from '../lib/scroll'
+import { cropSrcSet } from '../lib/images'
 
 const EASE = [0.22, 1, 0.36, 1]
 
@@ -22,7 +23,7 @@ function RotatingBadge() {
           </textPath>
         </text>
       </svg>
-      <img src="/images/c/manta-clasica.webp" alt="" className="badge__img" />
+      <img src="/images/c/manta-clasica-sm.webp" alt="" className="badge__img" />
     </div>
   )
 }
@@ -95,9 +96,11 @@ export default function Hero() {
           <motion.figure
             className="hero__img hero__img--main"
             style={{ y: yMain }}
-            initial={{ clipPath: 'inset(100% 0% 0% 0%)' }}
-            animate={{ clipPath: 'inset(0% 0% 0% 0%)' }}
-            transition={{ duration: 1.4, delay: 0.3, ease: [0.65, 0, 0.35, 1] }}
+            // Visible desde el primer momento (es lo que mide la velocidad de carga):
+            // entra con un zoom suave en lugar de taparse con una cortina.
+            initial={{ scale: 1.06 }}
+            animate={{ scale: 1 }}
+            transition={{ duration: 1.6, ease: [0.22, 1, 0.36, 1] }}
           >
             <motion.img
               src="/images/c/poncho-1.webp"
@@ -114,7 +117,12 @@ export default function Hero() {
             animate={{ clipPath: 'inset(0% 0% 0% 0%)' }}
             transition={{ duration: 1.3, delay: 0.7, ease: [0.65, 0, 0.35, 1] }}
           >
-            <img src="/images/c/pashmina-barracan.webp" alt="Pashmina tipo barracán" />
+            <img
+              src="/images/c/pashmina-barracan.webp"
+              srcSet={cropSrcSet('/images/c/pashmina-barracan.webp')}
+              sizes="(max-width: 640px) 42vw, 260px"
+              alt="Pashmina tipo barracán"
+            />
           </motion.figure>
 
           <motion.div

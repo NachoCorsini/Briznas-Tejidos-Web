@@ -3,6 +3,7 @@ import { WhatsAppIcon } from './Icons'
 import { MESSAGES, waLink } from '../config'
 import { CATEGORIES } from '../data/products'
 import { preloadImage } from '../lib/preload'
+import { cropSrcSet } from '../lib/images'
 
 const categoryLabel = (id) => CATEGORIES.find((c) => c.id === id)?.label
 
@@ -50,7 +51,14 @@ export default function ProductCard({ product, index, onOpen }) {
         onKeyDown={(e) => (e.key === 'Enter' || e.key === ' ') && (e.preventDefault(), onOpen(product))}
         aria-label={`Ver detalle de ${product.name}`}
       >
-        <img src={product.card || product.image} alt={product.name} loading="lazy" decoding="async" />
+        <img
+          src={product.card || product.image}
+          srcSet={product.card ? cropSrcSet(product.card) : undefined}
+          sizes="(max-width: 620px) 92vw, (max-width: 960px) 46vw, 300px"
+          alt={product.name}
+          loading="lazy"
+          decoding="async"
+        />
         <span className="card__glare" />
         <span className="card__view">Ver detalle</span>
       </motion.div>

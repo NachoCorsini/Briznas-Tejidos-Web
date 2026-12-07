@@ -69,6 +69,7 @@ export default function Lines() {
                   key={line.id}
                   src={line.image}
                   alt=""
+                  loading="lazy"
                   style={{ objectPosition: line.focus }}
                   initial={{ opacity: 0, scale: 1.12 }}
                   animate={{ opacity: 1, scale: 1 }}
