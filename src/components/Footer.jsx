@@ -1,0 +1,18 @@
+import Logo from './Logo'
+import { SITE } from '../config'
+
+export default function Footer() {
+  return (
+    <footer className="footer">
+      <div className="container footer__inner">
+        <div>
+          <Logo light />
+          <p className="footer__tag">{SITE.tagline}</p>
+        </div>
+        <p className="footer__copy">
+          © {new Date().getFullYear()} Briznas · {SITE.location}
+        </p>
+      </div>
+    </footer>
+  )
+}
